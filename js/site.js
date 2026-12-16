@@ -122,6 +122,9 @@
   certs.forEach(function (c, i) {
     c.addEventListener('click', function () { openLb(certs, i); });
   });
+  $$('[data-zoom]').forEach(function (z) {
+    z.addEventListener('click', function () { openLb([z], 0); });
+  });
   $('#lbClose').addEventListener('click', closeLb);
   $('#lbPrev').addEventListener('click', function () { show(idx - 1); });
   $('#lbNext').addEventListener('click', function () { show(idx + 1); });
@@ -149,6 +152,28 @@
       setTimeout(function () { $('#f-name').focus({ preventScroll: true }); }, reduce ? 0 : 600);
     });
   });
+
+  /* Next meet: days-out counter (local date) and sponsor shortcut */
+  var cd = $('#countdown');
+  if (cd) {
+    var meet = new Date(2027, 3, 17);
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var days = Math.round((meet - today) / 86400000);
+    if (days > 1) cd.textContent = '\u00b7 ' + days + ' days out';
+    else if (days === 1) cd.textContent = '\u00b7 Tomorrow';
+    else if (days === 0) cd.textContent = '\u00b7 Meet day';
+  }
+  var sponsorBtn = $('#sponsorBtn');
+  if (sponsorBtn) {
+    sponsorBtn.addEventListener('click', function () {
+      select.value = 'Sponsorship';
+      var m = $('#f-msg');
+      if (!m.value.trim()) m.value = "I'm interested in sponsoring Dave for the Broad Street Bully Primetime Flight on April 17, 2027.";
+      $('#contact').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      setTimeout(function () { $('#f-name').focus({ preventScroll: true }); }, reduce ? 0 : 600);
+    });
+  }
 
   /* Form: stays on the page, generic errors only */
   var status = $('#formStatus');
