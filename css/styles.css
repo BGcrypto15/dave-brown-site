@@ -277,6 +277,8 @@ footer{padding:90px 0 36px;border-top:1px solid var(--line);overflow:hidden}
 .foot-links{display:flex;gap:26px;flex-wrap:wrap}
 .foot-links a{font-family:var(--label);font-weight:600;text-transform:uppercase;letter-spacing:.16em;font-size:.8rem;color:var(--muted)}
 .foot-links a:hover{color:var(--ink)}
+footer .copy a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px;transition:color .3s var(--ease)}
+footer .copy a:hover{color:var(--red)}
 .copy{font-size:.8rem;color:var(--muted);opacity:.75}
 
 /* reveal */
