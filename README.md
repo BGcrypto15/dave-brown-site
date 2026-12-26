@@ -7,7 +7,7 @@ Static site. No build step, no framework: HTML, CSS and one script. GitHub pushe
 - `css/styles.css`: all styling
 - `js/site.js`: nav, scroll reveals, count-up numbers, gallery filters, photo viewer, contact form
 - `vercel.json`: security headers and image caching
-- `assets/brand/`: Dave's logo (`logo.webp`), the crown + DB nav mark (`mark.webp`) and the icons
+- `assets/brand/`: Dave's logo (`logo.webp`), the crown + DB nav mark (`mark-full.webp`) and the icons
 - `assets/records/`: the three USA Powerlifting world record certificates (IDFPA Worlds, Nov 5, 2026)
 - `assets/gallery/gallery-01.jpg` through `gallery-32.jpg`: the photo filmstrip
 - `assets/og-image.jpg`: the preview image shown when the link is shared

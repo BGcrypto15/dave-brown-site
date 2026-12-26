@@ -354,3 +354,15 @@ footer{padding:90px 0 36px;border-top:1px solid var(--line);overflow:hidden}
   .dot::after{display:none}
   .hero-photo img{transform:none}
 }
+
+/* narrow phones: keep the header on one line with the full-width logo */
+@media (max-width:385px){
+  .nav-in{gap:12px}
+  .brand{gap:9px}
+  .brand .mk{height:36px;margin:0}
+  .brand-txt b,.brand-txt span,.nav-links .btn{white-space:nowrap}
+}
+@media (max-width:345px){
+  .brand-txt{display:none}
+  .brand .mk{height:44px;margin:-4px 0}
+}
