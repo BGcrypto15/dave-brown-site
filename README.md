@@ -10,6 +10,7 @@ Static site. No build step, no framework: HTML, CSS and one script. GitHub pushe
 - `robots.txt` and `sitemap.xml`: tell search engines and AI crawlers what to read. They, the canonical line and the
   Person block in the head of `index.html` all use `https://thedavebrown.website/`, so update them together if the address
   changes. When titles or records change, update the `award` list in that block too.
+- The `google-site-verification` line in the head keeps Google Search Console connected. Don't remove it.
 - `assets/brand/`: Dave's logo (`logo.webp`), the crown + DB nav mark (`mark-full.webp`) and the icons
 - `assets/records/`: the three USA Powerlifting world record certificates (IDFPA Worlds, Nov 5, 2026)
 - `assets/gallery/gallery-01.jpg` through `gallery-32.jpg`: the photo filmstrip
